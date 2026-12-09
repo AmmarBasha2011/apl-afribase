@@ -1,20 +1,20 @@
 {
-  "name": "afribase",
-  "package": "afribase",
-  "version": "1.0.0",
-  "title": "مكتبة afribase للغة APL",
-  "description": "مكتبة afribase للغة APL. كلمات عربية للغة APL تلف حزمة afribase.",
-  "entry": "afribase_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "afribase"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "afribase"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-afribase"
+ "name": "afribase",
+ "package": "afribase",
+ "version": "1.0.0",
+ "title": "مكتبة afribase للغة APL",
+ "description": "التعامل مع منصة Afribase بأسماء عربية: الإضافة والحذف والاستعلام في قاعدة البيانات.",
+ "entry": "afribase_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "afribase"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "afribase"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-afribase"
 }
